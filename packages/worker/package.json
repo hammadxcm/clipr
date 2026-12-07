@@ -15,15 +15,15 @@
   },
   "dependencies": {
     "@clipr/core": "workspace:*",
-    "hono": "^4.13.16",
+    "hono": "^4.13.23",
     "qrcode": "^1.5.4"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20260531.1",
-    "@types/node": "^25.9.1",
+    "@cloudflare/workers-types": "^5.20261125.1",
+    "@types/node": "^26.6.11",
     "@types/qrcode": "^1.5.5",
-    "vitest": "^4.1.11",
-    "wrangler": "^4.95.0"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.168.0"
   },
   "engines": {
     "node": ">=22"
