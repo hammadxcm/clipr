@@ -1,5 +1,11 @@
 # @clipr/core
 
+## 0.0.17
+
+### Patch Changes
+
+- chore(deps): update dependencies and clear audit findings (#99)
+
 ## 0.0.16
 
 ### Patch Changes
